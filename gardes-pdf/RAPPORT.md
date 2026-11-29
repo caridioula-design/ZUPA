@@ -1,6 +1,6 @@
 # Dernière récupération des pharmacies de garde
 
-2026-11-28 14:27 UTC
+2026-11-29 14:29 UTC
 
 - **UNPPCI articles** : 303 : TOUR DE GARDE DU MOIS DE NOVEMBRE 2026
 - **UNPPCI article 303** : PDF : downloads.php?id=995, downloads.php?id=994
@@ -10,4 +10,4 @@
 - **pharmacies-de-garde.ci** : 119 pharmacies, période 2026-11-28→2026-12-04
 - **annuaireci.com** : 0 pharmacies, période 2026-11-28→2026-12-04
 - **Contrôle** : pharmacies-de-garde.ci : 119/119 pharmacies communes avec UNPPCI pour la semaine du 2026-11-28
-- **Pharmacies de garde** : 2 semaine(s) : 2026-11-21→2026-11-27 (190, UNPPCI (Abidjan), UNPPCI (intérieur)) ; 2026-11-28→2026-12-04 (205, UNPPCI (Abidjan), UNPPCI (intérieur))
+- **Pharmacies de garde** : 1 semaine(s) : 2026-11-28→2026-12-04 (205, UNPPCI (Abidjan), UNPPCI (intérieur))
