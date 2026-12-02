@@ -1,17 +1,17 @@
 {
- "source": "UNPPCI (Abidjan), UNPPCI (intérieur)",
- "maj": "2026-11-30",
+ "source": "pharmacies-de-garde.ci (Abidjan), précédent (intérieur)",
+ "maj": "2026-12-02",
  "du": "2026-11-28",
  "au": "2026-12-04",
  "pharmacies": [
   {
    "nom": "Pharmacie la Vierge du Signe",
-   "responsable": "M. gbangbo Ephiliet Ange-Martial",
+   "responsable": "M. Gbangbo Ephiliet Ange-Martial",
    "tel": "0778681174",
    "tels": [
     "0778681174"
    ],
-   "adresse": "Abobo Nguessankoi / Derriere la Station Oryx",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -20,10 +20,9 @@
    "responsable": "M. Seka Aho Joel Richard",
    "tel": "2524011820",
    "tels": [
-    "2524011820",
-    "0101611549"
+    "2524011820"
    ],
-   "adresse": "2eme Rond Point Autoroute Abobo Gare près du College St Joseph",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -34,7 +33,7 @@
    "tels": [
     "0747532532"
    ],
-   "adresse": "Abobo Sagbe / Derriere Rails",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -45,7 +44,7 @@
    "tels": [
     "0544292969"
    ],
-   "adresse": "Abobo Quartier Bc Terminus des Woros Woros",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -54,10 +53,9 @@
    "responsable": "M. Sai Donh Gbato",
    "tel": "0709862677",
    "tels": [
-    "0709862677",
-    "0709289894"
+    "0709862677"
    ],
-   "adresse": "Abobo Colatier sur la Voie Menant A Akéikoi",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -66,10 +64,9 @@
    "responsable": "Mme Gaddar Bosse Juliana",
    "tel": "0709846848",
    "tels": [
-    "0709846848",
-    "2521015738"
+    "0709846848"
    ],
-   "adresse": "Abobo Cinecool / entre le Rond Point de la Mairie et le Carrefour Samake",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -78,11 +75,9 @@
    "responsable": "M. Kone Yaya",
    "tel": "0556466412",
    "tels": [
-    "0556466412",
-    "0101820531",
-    "0779415101"
+    "0556466412"
    ],
-   "adresse": "Abobo Agbekoi près de l'École Nord et de l'Ageep",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -93,7 +88,7 @@
    "tels": [
     "0141126767"
    ],
-   "adresse": "Entrée Quartier Kennedy-Clouetcha / 400 M du Carrefour Sans Manquer",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -104,7 +99,7 @@
    "tels": [
     "0101608418"
    ],
-   "adresse": "Au Dessus du Zoo Face Station Total / Face CIE Plateau Dokui",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -113,10 +108,9 @@
    "responsable": "M. Dallo Guillaume",
    "tel": "2722533867",
    "tels": [
-    "2722533867",
-    "0789760417"
+    "2722533867"
    ],
-   "adresse": "Abobo entre le Petit Marché de Dokui et la Mosquee sur la Voie Menant au College Mahou",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -125,10 +119,9 @@
    "responsable": "M. Yoboue Serge",
    "tel": "0747983921",
    "tels": [
-    "0747983921",
-    "0141757010"
+    "0747983921"
    ],
-   "adresse": "Abobo Baoule Face au Commissariat du 34 Eme Arrondissement",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -139,7 +132,7 @@
    "tels": [
     "2724391313"
    ],
-   "adresse": "Autoroute d'Anyama / 500 M Apres Gendarmerie d'Abobo sur la Droite",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -148,10 +141,9 @@
    "responsable": "M. N'Guetta Kouao Alain Claude",
    "tel": "0700900910",
    "tels": [
-    "0700900910",
-    "2724525563"
+    "0700900910"
    ],
-   "adresse": "Abobo Sud Cocoteraie entre le CHU d'Abobo et le Groupe Scolaire d'Excellence Children Of Africa",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -160,12 +152,9 @@
    "responsable": "M. Gnaman Didier",
    "tel": "0705771745",
    "tels": [
-    "0705771745",
-    "2724576722",
-    "2724514128",
-    "0705505050"
+    "0705771745"
    ],
-   "adresse": "Abobotè entre le Cimetiere d'Abobotè et le Carrefour Samake",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -176,7 +165,7 @@
    "tels": [
     "2724390051"
    ],
-   "adresse": "Entre Commissariat du 15eme et Station Mobil / Bus 41-08-49",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": null
   },
@@ -185,11 +174,9 @@
    "responsable": "M. Kouao Aka",
    "tel": "2724526738",
    "tels": [
-    "2724526738",
-    "0778983552",
-    "0564719691"
+    "2724526738"
    ],
-   "adresse": "Route d'Anyama / PK 18 / Terminus Bus 76",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": "Abobo PK 18"
   },
@@ -198,10 +185,9 @@
    "responsable": "M. Coulibaly Kafana Daniel",
    "tel": "0102275613",
    "tels": [
-    "0102275613",
-    "0707899944"
+    "0102275613"
    ],
-   "adresse": "Abobo Ndotre A 300 M du Carrefour Ndotre Route de Yopougon",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": "Abobo PK 18"
   },
@@ -210,10 +196,9 @@
    "responsable": "M. Gohean Doho Bertin",
    "tel": "0778181859",
    "tels": [
-    "0778181859",
-    "2724529501"
+    "0778181859"
    ],
-   "adresse": "PK 18 Agoueto Carrefour CMA",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": "Abobo PK 18"
   },
@@ -222,10 +207,9 @@
    "responsable": "M. Tagoua Augustin",
    "tel": "0555475355",
    "tels": [
-    "0555475355",
-    "0102139396"
+    "0555475355"
    ],
-   "adresse": "Abobo N'Dotre Derriere le Groupe Scolaire Grace Jeanne Non Loin de la Nouvelle Formation Sanitaire en Construction",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": "Abobo PK 18"
   },
@@ -234,11 +218,9 @@
    "responsable": "Mme Koumare Fatoumata Epse Bamba",
    "tel": "2724332387",
    "tels": [
-    "2724332387",
-    "0779760428",
-    "0574133722"
+    "2724332387"
    ],
-   "adresse": "Abobo Pk18 en Face de la Cité SICOGI Concorde 2 en Allant A Bois Sec",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": "Abobo PK 18"
   },
@@ -249,7 +231,7 @@
    "tels": [
     "0712386831"
    ],
-   "adresse": "Carrefour Kobakro/ Route Ebimpe",
+   "adresse": null,
    "commune": "Abobo",
    "quartier": "Abobo PK 18"
   },
@@ -258,25 +240,22 @@
    "responsable": "Mme Assemian Josselayne Epse Goulia",
    "tel": "0595579506",
    "tels": [
-    "0595579506",
-    "0143544083"
+    "0595579506"
    ],
-   "adresse": "Anyama Quartier Zossonkoi Extension Environ 500 M de l'Hôpital Général d'Anyama",
+   "adresse": null,
    "commune": "Anyama",
-   "quartier": "Anyama"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Meydeba",
    "responsable": "Mme Medeba Yovossi Evelyne",
    "tel": "2723556244",
    "tels": [
-    "2723556244",
-    "0101052644",
-    "0789950090"
+    "2723556244"
    ],
-   "adresse": "Anyama en Face du Carrefour Cisse (Carrefour Policier) A Cote de Boni Auto École",
+   "adresse": null,
    "commune": "Anyama",
-   "quartier": "Anyama"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Route d'Anyama",
@@ -285,9 +264,9 @@
    "tels": [
     "0152788833"
    ],
-   "adresse": "Abobo PK 18 Face A la Societe Olam (Ex- Unicafe) A 100m de la Station Petroci",
+   "adresse": null,
    "commune": "Anyama",
-   "quartier": "Anyama"
+   "quartier": null
   },
   {
    "nom": "Pharmacie d'Alépé",
@@ -297,8 +276,8 @@
     "0709863383"
    ],
    "adresse": null,
-   "commune": "Alépé",
-   "quartier": "Alépé / Montezo / Brofodoume"
+   "commune": "Alépé + Montezo + Brofodoume",
+   "quartier": "Alépé + Montezo + Brofodoume"
   },
   {
    "nom": "Pharmacie du Chateau d'Eau",
@@ -307,7 +286,7 @@
    "tels": [
     "2720371168"
    ],
-   "adresse": "Bd William Jacob/ Adjamé Nord/ en Descendant les Rails vers la Sodeci",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -318,7 +297,7 @@
    "tels": [
     "0758094703"
    ],
-   "adresse": "Bd. Nangui Abrogoua / Face Dispensaire d'Adjamé / Non Loin du Commissariat du 3eme Arrondt et du Gd Marché",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -327,10 +306,9 @@
    "responsable": "Mme Bledou Dominique R.",
    "tel": "2720375433",
    "tels": [
-    "2720375433",
-    "0757494608"
+    "2720375433"
    ],
-   "adresse": "Gare Nord SOTRA Dans la Zone de Stationnement des Gbakas / Dans le Sens Adjamé Abobo",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -339,11 +317,9 @@
    "responsable": "M. Bosse Kevin",
    "tel": "0700321515",
    "tels": [
-    "0700321515",
-    "0503760606",
-    "0161174422"
+    "0700321515"
    ],
-   "adresse": "Près du FSU Com 220 Lgts (Ex Maternite Thérèse Houphouet Boigny)",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -352,10 +328,9 @@
    "responsable": "Mme N'Taye Siala Odile",
    "tel": "0140658649",
    "tels": [
-    "0140658649",
-    "0575163330"
+    "0140658649"
    ],
-   "adresse": "Prolongement de l'Avenue 13 / Quartier Latin Habitat Extension / près du Petit Marché",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -366,7 +341,7 @@
    "tels": [
     "2720371256"
    ],
-   "adresse": "Face Gare Stiff Daloa",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -377,7 +352,7 @@
    "tels": [
     "2720370906"
    ],
-   "adresse": "Avenue 13 / A 50 M de l'Église St Michel / en Face du Ceg/Harris",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -388,7 +363,7 @@
    "tels": [
     "0757485432"
    ],
-   "adresse": "220 Lgts / Place du Cinema Liberté",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Adjamé Centre"
   },
@@ -399,9 +374,9 @@
    "tels": [
     "0707365730"
    ],
-   "adresse": "Attécoubé vers Terminus Bus 09 / Face École Faidherbe",
+   "adresse": null,
    "commune": "Attécoubé",
-   "quartier": "Attécoubé"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Rehoboth",
@@ -410,21 +385,20 @@
    "tels": [
     "0101030629"
    ],
-   "adresse": "Attécoubé Quartier Ciscom près de la Maternite",
+   "adresse": null,
    "commune": "Attécoubé",
-   "quartier": "Attécoubé"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Christ Stella",
    "responsable": "M. Tai Raymond.",
    "tel": "0171561817",
    "tels": [
-    "0171561817",
-    "2720286296"
+    "0171561817"
    ],
-   "adresse": "Cité Fairmond Attécoubé Apres Nouvelle Gendarmerie",
+   "adresse": null,
    "commune": "Attécoubé",
-   "quartier": "Attécoubé"
+   "quartier": null
   },
   {
    "nom": "Pharmacie du Progres",
@@ -433,7 +407,7 @@
    "tels": [
     "2720371525"
    ],
-   "adresse": "Face Église St Kizito",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Williamsville"
   },
@@ -442,37 +416,33 @@
    "responsable": "Mme Akoman Veronique Bosson Epse Kouadio",
    "tel": "0779473922",
    "tels": [
-    "0779473922",
-    "0576545214"
+    "0779473922"
    ],
-   "adresse": "Paillet Extension / Non Loin du Zoo Carrefour Ci",
+   "adresse": null,
    "commune": "Adjamé",
    "quartier": "Williamsville"
   },
   {
    "nom": "Pharmacie Nissi",
-   "responsable": "M. sika Kouassi Charles",
+   "responsable": "M. Sika Kouassi Charles",
    "tel": "2722401904",
    "tels": [
-    "2722401904",
-    "0787316648",
-    "0758338848"
+    "2722401904"
    ],
-   "adresse": "Cité Feh Kesse sur la Nouvelle Voie Goudronnee / 300 M Apres l'École Maternelle la Prunelle",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Panacea",
    "responsable": "M. N'Guessan-Zekre Fabrice",
    "tel": "0711848345",
    "tels": [
-    "0711848345",
-    "0546539595"
+    "0711848345"
    ],
-   "adresse": "Bingerville Blvd Dominique Ouattara Apres Cité les Fougeres A Cote du Supermarche Smart Buy Market",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Notre Dame de la Nativite",
@@ -481,95 +451,75 @@
    "tels": [
     "2121805185"
    ],
-   "adresse": "Akouai Santé A 100 M du Carrefour CIE sur la Route d'Akandje",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Kore",
    "responsable": "M. Zoulou Kore",
    "tel": "0716001515",
    "tels": [
-    "0716001515",
-    "0101767632"
+    "0716001515"
    ],
-   "adresse": "Bingerville Gbagba Extension Carrefour Saint Cyrille",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Akre Albert Assamoi",
    "responsable": "Mme Liliane Akre",
    "tel": "0757136836",
    "tels": [
-    "0757136836",
-    "0140952428"
+    "0757136836"
    ],
-   "adresse": "Nlle Gare Routiere",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
-  },
-  {
-   "nom": "Pharmacie Villeneuve",
-   "responsable": "Mme Bella-Mihe Anne Marie",
-   "tel": "0100513737",
-   "tels": [
-    "0100513737",
-    "0713135021"
-   ],
-   "adresse": "21 50 0 3 97 36 / . Bingerville Carrefour Anan A Cote de la Station Shell",
-   "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Amaryllis",
    "responsable": "Mme Nasredine Epse Abadjinan Marie-Laure",
    "tel": "0141178292",
    "tels": [
-    "0141178292",
-    "2724308608"
+    "0141178292"
    ],
-   "adresse": "Bingerville Derriere le Jardin Botanique. Cites Spiac, Opes 1, S 3 I, Gare de Taxi",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Akandje",
    "responsable": "M. Louis Amon",
    "tel": "0172750101",
    "tels": [
-    "0172750101",
-    "0506391655",
-    "0700779670"
+    "0172750101"
    ],
-   "adresse": "Bingerville Akandje 2 en Face du Marché Non Loin des Societes Promotions Performers",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Idureil",
    "responsable": "Mme Soma Kyna Auguste Epse Angama",
    "tel": "0555740618",
    "tels": [
-    "0555740618",
-    "0749379573"
+    "0555740618"
    ],
-   "adresse": "Bingerville Koffikro Carrefour Bassamoise Non Loin de Cote d'Ivoire Energie",
+   "adresse": null,
    "commune": "Bingerville",
-   "quartier": "Bingerville"
+   "quartier": null
   },
   {
    "nom": "Pharmacie Hosanna",
    "responsable": "M. Daipo Guy",
    "tel": "2722552559",
    "tels": [
-    "2722552559",
-    "0101172931",
-    "0797643350"
+    "2722552559"
    ],
-   "adresse": "Riviera 3 Triangle/ entre le Centre des Impots de la Riviera et le Rd Point de l'Ancien Camp d'Akouédo/près de la Clinique St Viateur.",
-   "commune": "Cocody",
-   "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+   "adresse": null,
+   "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+   "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
   },
   {
    "nom": "Pharmacie St Georges d'Akouédo",
@@ -578,33 +528,31 @@
    "tels": [
     "2722472238"
    ],
-   "adresse": "Riviera III Apres Barrage / Tout Droit Autoroute de Bingerville / Quartier Genie 2000 1er Carrefour",
-   "commune": "Cocody",
-   "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+   "adresse": null,
+   "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+   "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
   },
   {
    "nom": "Pharmacie les Hortensias",
    "responsable": "Mme Pillah-Niali Epse N'Zi Jacqueline",
    "tel": "2722267588",
    "tels": [
-    "2722267588",
-    "0749494933"
+    "2722267588"
    ],
-   "adresse": "Riviera Akouédo Extension Face A la Cité Atci, Ancienne Route de Bingerville",
-   "commune": "Cocody",
-   "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+   "adresse": null,
+   "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+   "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
   },
   {
    "nom": "Pharmacie Eau Vive",
    "responsable": "Mme Boni Andree Marie Carmen",
    "tel": "2722473445",
    "tels": [
-    "2722473445",
-    "0758035800"
+    "2722473445"
    ],
-   "adresse": "Route Abatta / Carrefour Supermarche Ab Center",
-   "commune": "Cocody",
-   "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+   "adresse": null,
+   "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+   "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
   },
   {
    "nom": "Pharmacie les Laureats",
@@ -613,42 +561,38 @@
    "tels": [
     "0584431515"
    ],
-   "adresse": "Riviera Abatta / au Rez de Chaussee de l'Immeuble Sorana, A 50m de l'École Jules Verne, près de la Station Shell",
-   "commune": "Cocody",
-   "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+   "adresse": null,
+   "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+   "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
   },
   {
    "nom": "Pharmacie la Bénédiction",
    "responsable": "M. Gbey Sigui Diomande",
    "tel": "2722304240",
    "tels": [
-    "2722304240",
-    "0161066100"
+    "2722304240"
    ],
-   "adresse": "Zone de la Cité Sir / en Venant du CHU Tourner A Gauche aux Feux Tricolores / en Venant du Carrefour Nouveau Goudron Aller Tout Droit aux Feux Tricolores.",
-   "commune": "Cocody",
-   "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+   "adresse": null,
+   "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+   "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
   },
   {
    "nom": "Pharmacie Ephrata",
    "responsable": "Mme Doumatey Sylvie Epse Soppi",
    "tel": "0575379407",
    "tels": [
-    "0575379407",
-    "0777369010"
+    "0575379407"
    ],
-   "adresse": "Prolongement Mission Ephrata Riviera Carrefour / Abatta A Gauche sur la Route de la Cité Sir",
-   "commune": "Cocody",
-   "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+   "adresse": null,
+   "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+   "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
   },
   {
    "nom": "Pharmacie Arnica",
    "responsable": "M. Ouffoue Jules Olivier",
-   "tel": "0778591407",
-   "tels": [
-    "0778591407"
-   ],
-   "adresse": "22 59 56 78 / Riviera II près de la Petite Mosquee",
+   "tel": null,
+   "tels": [],
+   "adresse": "22 59 56 78",
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -657,10 +601,9 @@
    "responsable": "Mme Kone Epse Coly Alimatou",
    "tel": "2722246159",
    "tels": [
-    "2722246159",
-    "0779050505"
+    "2722246159"
    ],
-   "adresse": "II Plateaux 7eme Tranche / Route d'Attoban / 50 M Commissariat 30eme Arrondissement",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -669,21 +612,20 @@
    "responsable": "Mme Diakite Serie Marie Cecile",
    "tel": "2722477676",
    "tels": [
-    "2722477676",
-    "0707413858"
+    "2722477676"
    ],
-   "adresse": "Riviera III Allabra /Par le Bd Mitterrand/ Face A Cap Nord",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
   {
    "nom": "Pharmacie Philadelphie",
-   "responsable": "M. adon Jean Jacques",
+   "responsable": "M. Adon Jean Jacques",
    "tel": "0544623542",
    "tels": [
     "0544623542"
    ],
-   "adresse": "Cocody Riviera Golf Carrefour Sol Beni A l'Arret de Bus N°28 M'Pouto",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -692,11 +634,9 @@
    "responsable": "M. Lamine Lachiroy",
    "tel": "0712184791",
    "tels": [
-    "0712184791",
-    "0171206721",
-    "0505000952"
+    "0712184791"
    ],
-   "adresse": "Riviera Palmeraie / Sci les Rosiers 1er Programme en Face de la Barriere 6",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -705,11 +645,9 @@
    "responsable": "Mme Gabla Toutoukpe Liliane",
    "tel": "2722512575",
    "tels": [
-    "2722512575",
-    "0140340894",
-    "0712668574"
+    "2722512575"
    ],
-   "adresse": "Riviera Palmeraie /Situe entre le Supermarche Cdci et l'École Maci-Canada",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -718,11 +656,9 @@
    "responsable": "M. Kouame Tikori Roger",
    "tel": "2722496136",
    "tels": [
-    "2722496136",
-    "0102439410",
-    "0758188177"
+    "2722496136"
    ],
-   "adresse": "Cocody 9eme Tranche Abri 2000 sur Voie Principale entre Rond Point Ado et Celui Avant la Phcie Hermes",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -733,7 +669,7 @@
    "tels": [
     "0788880480"
    ],
-   "adresse": "Riviera Palmeraie / 200 M du Rond Point St Viateur Route Hôpital Général d'Angre",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -742,10 +678,9 @@
    "responsable": "Mme Yeo Diaby Sabine",
    "tel": "2721760645",
    "tels": [
-    "2721760645",
-    "0707006666"
+    "2721760645"
    ],
-   "adresse": "Riviera Palmeraie Dans le Centre Commercial de Kokoh Mall A 400 M du Nouveau CHU d'Angre",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -754,12 +689,9 @@
    "responsable": "M. Sanle Cresort",
    "tel": "2722899971",
    "tels": [
-    "2722899971",
-    "0710295515",
-    "0502325959",
-    "0151349696"
+    "2722899971"
    ],
-   "adresse": "Petro- Ivoire Djorogobite 1 / Adossee A Chateaux et Lumieres/ Avenue Tiemoko Meyliet Avant le Terminus SOTRA",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -768,10 +700,9 @@
    "responsable": "Mme Abiyou-Hua Nadege Andree",
    "tel": "0707936850",
    "tels": [
-    "0707936850",
-    "2722494934"
+    "0707936850"
    ],
-   "adresse": "Cocody Riviera Bonoumin / Voie Menant du College Andre Malrhaux A l'Église la Destinee (Nouveau Goudron)",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "Riviera"
   },
@@ -780,24 +711,22 @@
    "responsable": "Mme Bakayoko Ahoua",
    "tel": "2722442090",
    "tels": [
-    "2722442090",
-    "0778125747"
+    "2722442090"
    ],
-   "adresse": "Complexe Ho Ier Ivoire Palm Club / Boutique N° 7",
+   "adresse": null,
    "commune": "Cocody",
-   "quartier": "Cocody"
+   "quartier": "Cocody Centre"
   },
   {
    "nom": "Pharmacie Victoire Marie de Blockhauss",
    "responsable": "Mme Inchaud Anongba Edwige",
    "tel": "2722486891",
    "tels": [
-    "2722486891",
-    "0757492287"
+    "2722486891"
    ],
-   "adresse": "Terminus SOTRA / 200 M de l'Ho Ivoire",
+   "adresse": null,
    "commune": "Cocody",
-   "quartier": "Cocody"
+   "quartier": "Cocody Centre"
   },
   {
    "nom": "Pharmacie Ste Trinité",
@@ -806,7 +735,7 @@
    "tels": [
     "2722416888"
    ],
-   "adresse": "Carrefour Bd Latrille / Route de Williamsville / près Super Marché Prix Choc / Ligne Bus 49",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -817,7 +746,7 @@
    "tels": [
     "2722413390"
    ],
-   "adresse": "20 67 II Plateaux Rue des Jardins / Carrefour Commissariat 12eme Arrondt.",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -826,11 +755,9 @@
    "responsable": "Mme Diaha Christiane",
    "tel": "2722270117",
    "tels": [
-    "2722270117",
-    "0710394194",
-    "0500175757"
+    "2722270117"
    ],
-   "adresse": "Cocody 2 Plateaux Vallon, Derriere Station Total Rue des Jardins, A Cote de l'Ho la Licorne",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -839,11 +766,9 @@
    "responsable": "Mme Tia Lou Boti Marie-Chantal",
    "tel": "0506359305",
    "tels": [
-    "0506359305",
-    "0757492291",
-    "0747720304"
+    "0506359305"
    ],
-   "adresse": "II Plateaux Aghien / Commandant Sanon près de la Boulangerie Top Pain",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -852,10 +777,9 @@
    "responsable": "Mme Emieme Epse Yayo Arlette",
    "tel": "0707203477",
    "tels": [
-    "0707203477",
-    "2722534778"
+    "0707203477"
    ],
-   "adresse": "Mahou A la Rue des Bars",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -864,10 +788,9 @@
    "responsable": "Mme Ahnoux Ehkong M. C.",
    "tel": "2722421458",
    "tels": [
-    "2722421458",
-    "0777374428"
+    "2722421458"
    ],
-   "adresse": "Angre Bd Latrille/ 200 M Apres Petro-Ivoire /Carrefour Cafeiers 2 Stars 6 / Non Loin des Etablissements Cousteau",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -876,11 +799,9 @@
    "responsable": "M. M'Bassidje Kouao",
    "tel": "2722287057",
    "tels": [
-    "2722287057",
-    "0769458133",
-    "2722501032"
+    "2722287057"
    ],
-   "adresse": "II Plateaux Angre 9eme Tranche près de la CNPS Entrée Cité Star 12",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -889,10 +810,9 @@
    "responsable": "Mme Mambo Tchemele Linda",
    "tel": "2722523490",
    "tels": [
-    "2722523490",
-    "0748209078"
+    "2722523490"
    ],
-   "adresse": "Cafeiers 6 / Apres la Djibi / Route 9eme Tranche / Face Cité Bceao",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -903,7 +823,7 @@
    "tels": [
     "2722522376"
    ],
-   "adresse": "3eme Rue A Gauche / Apres Terminus Bus 81/82 / Dans le Centre Commercial de la Djibi",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -912,10 +832,9 @@
    "responsable": "M. Kouassi Michel Agbehy",
    "tel": "0711111155",
    "tels": [
-    "0711111155",
-    "2722271575"
+    "0711111155"
    ],
-   "adresse": "II Plateaux Angre Chateau/ Carrefour des Pretres",
+   "adresse": null,
    "commune": "Cocody",
    "quartier": "II Plateaux"
   },
@@ -924,10 +843,9 @@
    "responsable": "Mme Coulibaly S. Assetou",
    "tel": "2721286236",
    "tels": [
-    "2721286236",
-    "0101012332"
+    "2721286236"
    ],
-   "adresse": "Koumassi Remblais Rue du Canal Face Station Petroci",
+   "adresse": null,
    "commune": "Koumassi",
    "quartier": null
   },
@@ -936,10 +854,9 @@
    "responsable": "M. Dagou Adon Christophe",
    "tel": "2721363447",
    "tels": [
-    "2721363447",
-    "0747156661"
+    "2721363447"
    ],
-   "adresse": "Koumassi Remblais Ligne 11 / entre les Carrefours Colombe et 3 Ampoules",
+   "adresse": null,
    "commune": "Koumassi",
    "quartier": null
   },
@@ -948,10 +865,9 @@
    "responsable": "Mme Diaby Traore Djeneba",
    "tel": "2721285624",
    "tels": [
-    "2721285624",
-    "0707591497"
+    "2721285624"
    ],
-   "adresse": "Koumassi Boulevard du 7 Decembre en Face du Foyer des Jeunes - près de l'Église St Etienne",
+   "adresse": null,
    "commune": "Koumassi",
    "quartier": null
   },
@@ -960,10 +876,9 @@
    "responsable": "Mme Mambey Papaly Adjoa Sika",
    "tel": "2721361891",
    "tels": [
-    "2721361891",
-    "0102737507"
+    "2721361891"
    ],
-   "adresse": "Koumassi Nord-Est/ Face Residences Agoutis/Carrefour Campement",
+   "adresse": null,
    "commune": "Koumassi",
    "quartier": null
   },
@@ -972,10 +887,9 @@
    "responsable": "Mme Ibo Odi Catherine",
    "tel": "2721527757",
    "tels": [
-    "2721527757",
-    "0759064011"
+    "2721527757"
    ],
-   "adresse": "Koumassi SICOGI III / Face Depot SOTRA / Dernier Arret Bus 25",
+   "adresse": null,
    "commune": "Koumassi",
    "quartier": null
   },
@@ -984,10 +898,9 @@
    "responsable": "M. Akonguhi N'Dry Jules",
    "tel": "2722461970",
    "tels": [
-    "2722461970",
-    "0705773907"
+    "2722461970"
    ],
-   "adresse": "Koumassi Quartier Inch'Allah/ Rue des Sciences, au Rdc de l'Immeuble ''la Lune''",
+   "adresse": null,
    "commune": "Koumassi",
    "quartier": null
   },
@@ -996,10 +909,9 @@
    "responsable": "Mme Nuan-Aliman Elisabeth",
    "tel": "2721398381",
    "tels": [
-    "2721398381",
-    "0777308032"
+    "2721398381"
    ],
-   "adresse": "Marcory Nouveau Marché / Bd du Cameroun / Bus N° 05",
+   "adresse": null,
    "commune": "Marcory",
    "quartier": "Marcory Nord"
   },
@@ -1010,7 +922,7 @@
    "tels": [
     "2721567715"
    ],
-   "adresse": "Avenue de la Cote d'Ivoire / Non Loin de la Pmi de Marcory",
+   "adresse": null,
    "commune": "Marcory",
    "quartier": "Marcory Nord"
   },
@@ -1019,10 +931,9 @@
    "responsable": "M. Taqui Jean Olivier",
    "tel": "2721263019",
    "tels": [
-    "2721263019",
-    "0708018338"
+    "2721263019"
    ],
-   "adresse": "Bd de Loraine / Face A la Sib Marcory et Station Texaco",
+   "adresse": null,
    "commune": "Marcory",
    "quartier": "Marcory Nord"
   },
@@ -1033,7 +944,7 @@
    "tels": [
     "2721262797"
    ],
-   "adresse": "Marcory Anoumaba vers Artci / au Niveau de l'Institut Froebel",
+   "adresse": null,
    "commune": "Marcory",
    "quartier": "Anoumabo"
   },
@@ -1042,10 +953,9 @@
    "responsable": "Mme Aka Lyne Wayou",
    "tel": "0140306980",
    "tels": [
-    "0140306980",
-    "0747764495"
+    "0140306980"
    ],
-   "adresse": "Marcory Zone 4c / Rue du Canal / Face Immeuble les Elfes",
+   "adresse": null,
    "commune": "Marcory",
    "quartier": "Marcory Sud"
   },
@@ -1054,10 +964,9 @@
    "responsable": "M. Blohoua Erick Olivier",
    "tel": "2721259676",
    "tels": [
-    "2721259676",
-    "0101036605"
+    "2721259676"
    ],
-   "adresse": "Zone 4 C / 36 Rue Paul Langevin / A 500 M de Mercedes",
+   "adresse": null,
    "commune": "Marcory",
    "quartier": "Marcory Sud"
   },
@@ -1066,10 +975,9 @@
    "responsable": "Mme Kesse Rita Yah Murielle / M. Bedji Blaise Antoine",
    "tel": "2721353515",
    "tels": [
-    "2721353515",
-    "0502492107"
+    "2721353515"
    ],
-   "adresse": "Centre Commercial Prima",
+   "adresse": null,
    "commune": "Marcory",
    "quartier": "Marcory Sud"
   },
@@ -1078,11 +986,9 @@
    "responsable": "M. Pitte Beugre",
    "tel": "2720227598",
    "tels": [
-    "2720227598",
-    "0505276877",
-    "0505279649"
+    "2720227598"
    ],
-   "adresse": "43 62 / 23 73 / Av. Marchand entre Externat St. Paul et Ho Ibis Plateau",
+   "adresse": null,
    "commune": "Plateau",
    "quartier": null
   },
@@ -1093,21 +999,20 @@
    "tels": [
     "2721277848"
    ],
-   "adresse": "79 43 / Angle Av. Pacifique & Rue des Espadons Prolongement de la Boulangerie Boe et du Ceg / Port Bouët",
+   "adresse": null,
    "commune": "Port-Bouët",
-   "quartier": "Centre"
+   "quartier": "Port Bouët Centre"
   },
   {
    "nom": "Pharmacie St Ambroise",
    "responsable": "M. Yayo Serge",
    "tel": "2521006275",
    "tels": [
-    "2521006275",
-    "0566019999"
+    "2521006275"
    ],
-   "adresse": "Port Bouët SOGEFIHA Face au Stade Seni Fofana",
+   "adresse": null,
    "commune": "Port-Bouët",
-   "quartier": "Centre"
+   "quartier": "Port Bouët Centre"
   },
   {
    "nom": "Pharmacie Djigui",
@@ -1116,9 +1021,9 @@
    "tels": [
     "2121800534"
    ],
-   "adresse": "Face Nouveau Marché 30 M du Commissariat / Angle Avenue Atlantique et Av. Pacifique",
+   "adresse": null,
    "commune": "Port-Bouët",
-   "quartier": "Centre"
+   "quartier": "Port Bouët Centre"
   },
   {
    "nom": "Pharmacie des Entreprises",
@@ -1127,7 +1032,7 @@
    "tels": [
     "2721271732"
    ],
-   "adresse": "Vridi Zone Industrielle Face Ancien Toyota-Premoto sur Voie Principale 250 M Environ du Tripostal",
+   "adresse": null,
    "commune": "Port-Bouët",
    "quartier": "Vridi"
   },
@@ -1136,47 +1041,42 @@
    "responsable": "M. Bruno Basile",
    "tel": "0101693891",
    "tels": [
-    "0101693891",
-    "0708024786"
+    "0101693891"
    ],
-   "adresse": "Port Bouët / Rue Casier Carrefour Bachirou sur la Voie de l'Église Catholique Christ Roi de Jean Folly",
+   "adresse": null,
    "commune": "Port-Bouët",
-   "quartier": "Adjouffou / Gonzaq / Anani"
+   "quartier": "Adjouffou + Gonzaq + Anani"
   },
   {
    "nom": "Pharmacie St Louis de Gonzag",
    "responsable": "Mme Eboua M. Thérèse Epse Kodja",
    "tel": "0758094625",
    "tels": [
-    "0758094625",
-    "0142509855"
+    "0758094625"
    ],
-   "adresse": "Face Lycee Municipal de Gonzag",
+   "adresse": null,
    "commune": "Port-Bouët",
-   "quartier": "Adjouffou / Gonzaq / Anani"
+   "quartier": "Adjouffou + Gonzaq + Anani"
   },
   {
    "nom": "Pharmacie de la Bénédiction",
    "responsable": "M. Vehi Jean-Baptiste Innocent",
    "tel": "0143208214",
    "tels": [
-    "0143208214",
-    "2733734846",
-    "2833734835"
+    "0143208214"
    ],
-   "adresse": "Carrefour Motar Dans la Zone du Jockey Club - Gonzagueville Cocoteraie",
+   "adresse": null,
    "commune": "Port-Bouët",
-   "quartier": "Adjouffou / Gonzaq / Anani"
+   "quartier": "Adjouffou + Gonzaq + Anani"
   },
   {
    "nom": "Pharmacie Avenue 8",
    "responsable": "Mme Anoh Gnomalan Rose-Armande",
    "tel": "2721240591",
    "tels": [
-    "2721240591",
-    "0749031387"
+    "2721240591"
    ],
-   "adresse": "Près du Commissariat du 2eme Arrondt. et Cinema Vox",
+   "adresse": null,
    "commune": "Treichville",
    "quartier": null
   },
@@ -1185,10 +1085,9 @@
    "responsable": "Mme Doumbia Cissoko Mariame",
    "tel": "2721251314",
    "tels": [
-    "2721251314",
-    "2721251315"
+    "2721251314"
    ],
-   "adresse": "Treichville Bd Marseille entre Sari – Peugeot et Ets Bernabe / Face Ci Ecom",
+   "adresse": null,
    "commune": "Treichville",
    "quartier": null
   },
@@ -1197,10 +1096,9 @@
    "responsable": "M. Anoma Joel",
    "tel": "2721254583",
    "tels": [
-    "2721254583",
-    "0140599039"
+    "2721254583"
    ],
-   "adresse": "Entrée Quartier Douanes Par Bd Valery Giscard d'Estaing /Face Marché de Portables",
+   "adresse": null,
    "commune": "Treichville",
    "quartier": null
   },
@@ -1209,35 +1107,20 @@
    "responsable": "M. Akre Beugre Theodore",
    "tel": "2721323990",
    "tels": [
-    "2721323990",
-    "0171288572",
-    "0758480789"
+    "2721323990"
    ],
-   "adresse": "Face Nouveau Lycee Municipal d'Attécoubé / près de la Formation Sanitaire M. Faitai Abobodoume / Carrefour des Gbakas",
+   "adresse": null,
    "commune": "Yopougon",
-   "quartier": "Abobodoume / Locodjoro"
-  },
-  {
-   "nom": "Pharmacie Mère de Graces",
-   "responsable": "M. Kei Kian Toualy Eric",
-   "tel": "0556004354",
-   "tels": [
-    "0556004354",
-    "0720603560"
-   ],
-   "adresse": "27 / 23 22 85 02 / Banco Nord sur l'Axe Institut des Aveugles - S.i Beton",
-   "commune": "Yopougon",
-   "quartier": "Abobodoume / Locodjoro"
+   "quartier": "Abobodoume + Locodjoro"
   },
   {
    "nom": "Pharmacie Vie Divine d'Allokoi",
    "responsable": "Mme Akatchi Bomisso Sylvie",
    "tel": "0705757690",
    "tels": [
-    "0705757690",
-    "0501192323"
+    "0705757690"
    ],
-   "adresse": "Autoroute du Nord (Km22) en Face de la Nouvelle Zone Industrielle de Yopougon",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Allokoi PK 23"
   },
@@ -1246,11 +1129,9 @@
    "responsable": "M. Sotty Koffi Gervais",
    "tel": "0142719028",
    "tels": [
-    "0142719028",
-    "0777307804",
-    "2723241946"
+    "0142719028"
    ],
-   "adresse": "Yopougon SICOGI Face College William Ponty",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 1"
   },
@@ -1259,10 +1140,9 @@
    "responsable": "M. Domo Aboude Jean-Claude",
    "tel": "2523012000",
    "tels": [
-    "2523012000",
-    "0708768464"
+    "2523012000"
    ],
-   "adresse": "Yopougon SOGEFIHA \" Magasin \" / Route Niangon",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 2"
   },
@@ -1271,10 +1151,9 @@
    "responsable": "Mme Ikpe Soro Marcelle Olga.",
    "tel": "0103133552",
    "tels": [
-    "0103133552",
-    "0172605692"
+    "0103133552"
    ],
-   "adresse": "Yopougon Attie Nouveau Goudron A Proximite de l'Espace Allocodrome de Banco II /Face EPP Banco Iix",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 3"
   },
@@ -1283,10 +1162,9 @@
    "responsable": "M. Coulibaly Eric Richard",
    "tel": "0789844982",
    "tels": [
-    "0789844982",
-    "0141000243"
+    "0789844982"
    ],
-   "adresse": "Yopougon Toit Rouge Apres la Poste/ sur Voie Allant A la Lonaci et au College Offoumou Yapo",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 4"
   },
@@ -1295,11 +1173,9 @@
    "responsable": "M. Kouakou Kouadio Evariste",
    "tel": "0102217727",
    "tels": [
-    "0102217727",
-    "0758499692",
-    "2523001467"
+    "0102217727"
    ],
-   "adresse": "Yopougon Sopim / Ancien Bel Air Avant Carrefour College St Louis Zone du Marché Gfci Face Maquis le \" Pitch \"",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 5"
   },
@@ -1310,7 +1186,7 @@
    "tels": [
     "2723458407"
    ],
-   "adresse": "Toit Rouge / Route Abobodoume",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 6"
   },
@@ -1319,10 +1195,9 @@
    "responsable": "M. Kouassi Atse Cedric.",
    "tel": "0758094725",
    "tels": [
-    "0758094725",
-    "2723504879"
+    "0758094725"
    ],
-   "adresse": "Yopougon Camp Militaire / Gare Gbakas / 200 M Terminus SOTRA / Bus 37",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 7"
   },
@@ -1331,11 +1206,9 @@
    "responsable": "M. Kouassi N'Dri N. Honore",
    "tel": "2723426884",
    "tels": [
-    "2723426884",
-    "0704539758",
-    "0505061960"
+    "2723426884"
    ],
-   "adresse": "A 300 M du Supermarche ''Super U'' Ancien Cinema Saguidiba en Allant vers la SIDECI",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 8"
   },
@@ -1344,10 +1217,9 @@
    "responsable": "M. Boti Marc Arsene",
    "tel": "0720107090",
    "tels": [
-    "0720107090",
-    "2523002052"
+    "0720107090"
    ],
-   "adresse": "Yopougon Maroc Carrefour Obama entre Station Shell et Ho Kimi",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 9"
   },
@@ -1356,11 +1228,9 @@
    "responsable": "M. Zoraud Alain",
    "tel": "2723456238",
    "tels": [
-    "2723456238",
-    "0101180225",
-    "0789401420"
+    "2723456238"
    ],
-   "adresse": "Yopougon Niangon Nord Academie Fin Goudron (Route de Pays Bas)",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 10"
   },
@@ -1369,10 +1239,9 @@
    "responsable": "Mme Traore Aissata",
    "tel": "2723462715",
    "tels": [
-    "2723462715",
-    "0504986025"
+    "2723462715"
    ],
-   "adresse": "27 80 / Yopougon Niangon Nord / entre Station Lubafrique & College Anador",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 11"
   },
@@ -1381,10 +1250,9 @@
    "responsable": "M. Angnimel Lasme Herve",
    "tel": "2723466053",
    "tels": [
-    "2723466053",
-    "0103218860"
+    "2723466053"
    ],
-   "adresse": "Route Niangon Nord - Face Mosquee Al Bilal / Bus N° 39",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 12"
   },
@@ -1395,7 +1263,7 @@
    "tels": [
     "2723451152"
    ],
-   "adresse": "Yopougon Ananeraie Route de Dabou entre Manutention Africaine et Carrefour Sodeci Face Quartier Bonikro",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 13"
   },
@@ -1404,10 +1272,9 @@
    "responsable": "Mme Sonhon Anet",
    "tel": "2723415312",
    "tels": [
-    "2723415312",
-    "0703949878"
+    "2723415312"
    ],
-   "adresse": "Yopougon Face au CHU",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 14"
   },
@@ -1418,7 +1285,7 @@
    "tels": [
     "2723525866"
    ],
-   "adresse": "Yopougon Gesco Autoroute du Nord 100 Metres Avant le Corridor",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 15"
   },
@@ -1427,10 +1294,9 @@
    "responsable": "M. Aguidou Nguessan Herve",
    "tel": "0787437727",
    "tels": [
-    "0787437727",
-    "0140057648"
+    "0787437727"
    ],
-   "adresse": "Yopougon Quartier Beago / près de l'Église Catholique Ste Trinité",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 16"
   },
@@ -1439,10 +1305,9 @@
    "responsable": "M. Kouakou Ivan Bekan-N'Thy",
    "tel": "0719464607",
    "tels": [
-    "0719464607",
-    "0594946262"
+    "0719464607"
    ],
-   "adresse": "Yopougon Zone Industrielle / Quartier Déguerpi",
+   "adresse": null,
    "commune": "Yopougon",
    "quartier": "Secteur 17"
   },
@@ -2518,16 +2383,16 @@
   {
    "du": "2026-11-28",
    "au": "2026-12-04",
-   "source": "UNPPCI (Abidjan), UNPPCI (intérieur)",
+   "source": "pharmacies-de-garde.ci (Abidjan), précédent (intérieur)",
    "pharmacies": [
     {
      "nom": "Pharmacie la Vierge du Signe",
-     "responsable": "M. gbangbo Ephiliet Ange-Martial",
+     "responsable": "M. Gbangbo Ephiliet Ange-Martial",
      "tel": "0778681174",
      "tels": [
       "0778681174"
      ],
-     "adresse": "Abobo Nguessankoi / Derriere la Station Oryx",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2536,10 +2401,9 @@
      "responsable": "M. Seka Aho Joel Richard",
      "tel": "2524011820",
      "tels": [
-      "2524011820",
-      "0101611549"
+      "2524011820"
      ],
-     "adresse": "2eme Rond Point Autoroute Abobo Gare près du College St Joseph",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2550,7 +2414,7 @@
      "tels": [
       "0747532532"
      ],
-     "adresse": "Abobo Sagbe / Derriere Rails",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2561,7 +2425,7 @@
      "tels": [
       "0544292969"
      ],
-     "adresse": "Abobo Quartier Bc Terminus des Woros Woros",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2570,10 +2434,9 @@
      "responsable": "M. Sai Donh Gbato",
      "tel": "0709862677",
      "tels": [
-      "0709862677",
-      "0709289894"
+      "0709862677"
      ],
-     "adresse": "Abobo Colatier sur la Voie Menant A Akéikoi",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2582,10 +2445,9 @@
      "responsable": "Mme Gaddar Bosse Juliana",
      "tel": "0709846848",
      "tels": [
-      "0709846848",
-      "2521015738"
+      "0709846848"
      ],
-     "adresse": "Abobo Cinecool / entre le Rond Point de la Mairie et le Carrefour Samake",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2594,11 +2456,9 @@
      "responsable": "M. Kone Yaya",
      "tel": "0556466412",
      "tels": [
-      "0556466412",
-      "0101820531",
-      "0779415101"
+      "0556466412"
      ],
-     "adresse": "Abobo Agbekoi près de l'École Nord et de l'Ageep",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2609,7 +2469,7 @@
      "tels": [
       "0141126767"
      ],
-     "adresse": "Entrée Quartier Kennedy-Clouetcha / 400 M du Carrefour Sans Manquer",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2620,7 +2480,7 @@
      "tels": [
       "0101608418"
      ],
-     "adresse": "Au Dessus du Zoo Face Station Total / Face CIE Plateau Dokui",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2629,10 +2489,9 @@
      "responsable": "M. Dallo Guillaume",
      "tel": "2722533867",
      "tels": [
-      "2722533867",
-      "0789760417"
+      "2722533867"
      ],
-     "adresse": "Abobo entre le Petit Marché de Dokui et la Mosquee sur la Voie Menant au College Mahou",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2641,10 +2500,9 @@
      "responsable": "M. Yoboue Serge",
      "tel": "0747983921",
      "tels": [
-      "0747983921",
-      "0141757010"
+      "0747983921"
      ],
-     "adresse": "Abobo Baoule Face au Commissariat du 34 Eme Arrondissement",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2655,7 +2513,7 @@
      "tels": [
       "2724391313"
      ],
-     "adresse": "Autoroute d'Anyama / 500 M Apres Gendarmerie d'Abobo sur la Droite",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2664,10 +2522,9 @@
      "responsable": "M. N'Guetta Kouao Alain Claude",
      "tel": "0700900910",
      "tels": [
-      "0700900910",
-      "2724525563"
+      "0700900910"
      ],
-     "adresse": "Abobo Sud Cocoteraie entre le CHU d'Abobo et le Groupe Scolaire d'Excellence Children Of Africa",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2676,12 +2533,9 @@
      "responsable": "M. Gnaman Didier",
      "tel": "0705771745",
      "tels": [
-      "0705771745",
-      "2724576722",
-      "2724514128",
-      "0705505050"
+      "0705771745"
      ],
-     "adresse": "Abobotè entre le Cimetiere d'Abobotè et le Carrefour Samake",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2692,7 +2546,7 @@
      "tels": [
       "2724390051"
      ],
-     "adresse": "Entre Commissariat du 15eme et Station Mobil / Bus 41-08-49",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": null
     },
@@ -2701,11 +2555,9 @@
      "responsable": "M. Kouao Aka",
      "tel": "2724526738",
      "tels": [
-      "2724526738",
-      "0778983552",
-      "0564719691"
+      "2724526738"
      ],
-     "adresse": "Route d'Anyama / PK 18 / Terminus Bus 76",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": "Abobo PK 18"
     },
@@ -2714,10 +2566,9 @@
      "responsable": "M. Coulibaly Kafana Daniel",
      "tel": "0102275613",
      "tels": [
-      "0102275613",
-      "0707899944"
+      "0102275613"
      ],
-     "adresse": "Abobo Ndotre A 300 M du Carrefour Ndotre Route de Yopougon",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": "Abobo PK 18"
     },
@@ -2726,10 +2577,9 @@
      "responsable": "M. Gohean Doho Bertin",
      "tel": "0778181859",
      "tels": [
-      "0778181859",
-      "2724529501"
+      "0778181859"
      ],
-     "adresse": "PK 18 Agoueto Carrefour CMA",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": "Abobo PK 18"
     },
@@ -2738,10 +2588,9 @@
      "responsable": "M. Tagoua Augustin",
      "tel": "0555475355",
      "tels": [
-      "0555475355",
-      "0102139396"
+      "0555475355"
      ],
-     "adresse": "Abobo N'Dotre Derriere le Groupe Scolaire Grace Jeanne Non Loin de la Nouvelle Formation Sanitaire en Construction",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": "Abobo PK 18"
     },
@@ -2750,11 +2599,9 @@
      "responsable": "Mme Koumare Fatoumata Epse Bamba",
      "tel": "2724332387",
      "tels": [
-      "2724332387",
-      "0779760428",
-      "0574133722"
+      "2724332387"
      ],
-     "adresse": "Abobo Pk18 en Face de la Cité SICOGI Concorde 2 en Allant A Bois Sec",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": "Abobo PK 18"
     },
@@ -2765,7 +2612,7 @@
      "tels": [
       "0712386831"
      ],
-     "adresse": "Carrefour Kobakro/ Route Ebimpe",
+     "adresse": null,
      "commune": "Abobo",
      "quartier": "Abobo PK 18"
     },
@@ -2774,25 +2621,22 @@
      "responsable": "Mme Assemian Josselayne Epse Goulia",
      "tel": "0595579506",
      "tels": [
-      "0595579506",
-      "0143544083"
+      "0595579506"
      ],
-     "adresse": "Anyama Quartier Zossonkoi Extension Environ 500 M de l'Hôpital Général d'Anyama",
+     "adresse": null,
      "commune": "Anyama",
-     "quartier": "Anyama"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Meydeba",
      "responsable": "Mme Medeba Yovossi Evelyne",
      "tel": "2723556244",
      "tels": [
-      "2723556244",
-      "0101052644",
-      "0789950090"
+      "2723556244"
      ],
-     "adresse": "Anyama en Face du Carrefour Cisse (Carrefour Policier) A Cote de Boni Auto École",
+     "adresse": null,
      "commune": "Anyama",
-     "quartier": "Anyama"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Route d'Anyama",
@@ -2801,9 +2645,9 @@
      "tels": [
       "0152788833"
      ],
-     "adresse": "Abobo PK 18 Face A la Societe Olam (Ex- Unicafe) A 100m de la Station Petroci",
+     "adresse": null,
      "commune": "Anyama",
-     "quartier": "Anyama"
+     "quartier": null
     },
     {
      "nom": "Pharmacie d'Alépé",
@@ -2813,8 +2657,8 @@
       "0709863383"
      ],
      "adresse": null,
-     "commune": "Alépé",
-     "quartier": "Alépé / Montezo / Brofodoume"
+     "commune": "Alépé + Montezo + Brofodoume",
+     "quartier": "Alépé + Montezo + Brofodoume"
     },
     {
      "nom": "Pharmacie du Chateau d'Eau",
@@ -2823,7 +2667,7 @@
      "tels": [
       "2720371168"
      ],
-     "adresse": "Bd William Jacob/ Adjamé Nord/ en Descendant les Rails vers la Sodeci",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2834,7 +2678,7 @@
      "tels": [
       "0758094703"
      ],
-     "adresse": "Bd. Nangui Abrogoua / Face Dispensaire d'Adjamé / Non Loin du Commissariat du 3eme Arrondt et du Gd Marché",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2843,10 +2687,9 @@
      "responsable": "Mme Bledou Dominique R.",
      "tel": "2720375433",
      "tels": [
-      "2720375433",
-      "0757494608"
+      "2720375433"
      ],
-     "adresse": "Gare Nord SOTRA Dans la Zone de Stationnement des Gbakas / Dans le Sens Adjamé Abobo",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2855,11 +2698,9 @@
      "responsable": "M. Bosse Kevin",
      "tel": "0700321515",
      "tels": [
-      "0700321515",
-      "0503760606",
-      "0161174422"
+      "0700321515"
      ],
-     "adresse": "Près du FSU Com 220 Lgts (Ex Maternite Thérèse Houphouet Boigny)",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2868,10 +2709,9 @@
      "responsable": "Mme N'Taye Siala Odile",
      "tel": "0140658649",
      "tels": [
-      "0140658649",
-      "0575163330"
+      "0140658649"
      ],
-     "adresse": "Prolongement de l'Avenue 13 / Quartier Latin Habitat Extension / près du Petit Marché",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2882,7 +2722,7 @@
      "tels": [
       "2720371256"
      ],
-     "adresse": "Face Gare Stiff Daloa",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2893,7 +2733,7 @@
      "tels": [
       "2720370906"
      ],
-     "adresse": "Avenue 13 / A 50 M de l'Église St Michel / en Face du Ceg/Harris",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2904,7 +2744,7 @@
      "tels": [
       "0757485432"
      ],
-     "adresse": "220 Lgts / Place du Cinema Liberté",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Adjamé Centre"
     },
@@ -2915,9 +2755,9 @@
      "tels": [
       "0707365730"
      ],
-     "adresse": "Attécoubé vers Terminus Bus 09 / Face École Faidherbe",
+     "adresse": null,
      "commune": "Attécoubé",
-     "quartier": "Attécoubé"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Rehoboth",
@@ -2926,21 +2766,20 @@
      "tels": [
       "0101030629"
      ],
-     "adresse": "Attécoubé Quartier Ciscom près de la Maternite",
+     "adresse": null,
      "commune": "Attécoubé",
-     "quartier": "Attécoubé"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Christ Stella",
      "responsable": "M. Tai Raymond.",
      "tel": "0171561817",
      "tels": [
-      "0171561817",
-      "2720286296"
+      "0171561817"
      ],
-     "adresse": "Cité Fairmond Attécoubé Apres Nouvelle Gendarmerie",
+     "adresse": null,
      "commune": "Attécoubé",
-     "quartier": "Attécoubé"
+     "quartier": null
     },
     {
      "nom": "Pharmacie du Progres",
@@ -2949,7 +2788,7 @@
      "tels": [
       "2720371525"
      ],
-     "adresse": "Face Église St Kizito",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Williamsville"
     },
@@ -2958,37 +2797,33 @@
      "responsable": "Mme Akoman Veronique Bosson Epse Kouadio",
      "tel": "0779473922",
      "tels": [
-      "0779473922",
-      "0576545214"
+      "0779473922"
      ],
-     "adresse": "Paillet Extension / Non Loin du Zoo Carrefour Ci",
+     "adresse": null,
      "commune": "Adjamé",
      "quartier": "Williamsville"
     },
     {
      "nom": "Pharmacie Nissi",
-     "responsable": "M. sika Kouassi Charles",
+     "responsable": "M. Sika Kouassi Charles",
      "tel": "2722401904",
      "tels": [
-      "2722401904",
-      "0787316648",
-      "0758338848"
+      "2722401904"
      ],
-     "adresse": "Cité Feh Kesse sur la Nouvelle Voie Goudronnee / 300 M Apres l'École Maternelle la Prunelle",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Panacea",
      "responsable": "M. N'Guessan-Zekre Fabrice",
      "tel": "0711848345",
      "tels": [
-      "0711848345",
-      "0546539595"
+      "0711848345"
      ],
-     "adresse": "Bingerville Blvd Dominique Ouattara Apres Cité les Fougeres A Cote du Supermarche Smart Buy Market",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Notre Dame de la Nativite",
@@ -2997,95 +2832,75 @@
      "tels": [
       "2121805185"
      ],
-     "adresse": "Akouai Santé A 100 M du Carrefour CIE sur la Route d'Akandje",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Kore",
      "responsable": "M. Zoulou Kore",
      "tel": "0716001515",
      "tels": [
-      "0716001515",
-      "0101767632"
+      "0716001515"
      ],
-     "adresse": "Bingerville Gbagba Extension Carrefour Saint Cyrille",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Akre Albert Assamoi",
      "responsable": "Mme Liliane Akre",
      "tel": "0757136836",
      "tels": [
-      "0757136836",
-      "0140952428"
+      "0757136836"
      ],
-     "adresse": "Nlle Gare Routiere",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
-    },
-    {
-     "nom": "Pharmacie Villeneuve",
-     "responsable": "Mme Bella-Mihe Anne Marie",
-     "tel": "0100513737",
-     "tels": [
-      "0100513737",
-      "0713135021"
-     ],
-     "adresse": "21 50 0 3 97 36 / . Bingerville Carrefour Anan A Cote de la Station Shell",
-     "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Amaryllis",
      "responsable": "Mme Nasredine Epse Abadjinan Marie-Laure",
      "tel": "0141178292",
      "tels": [
-      "0141178292",
-      "2724308608"
+      "0141178292"
      ],
-     "adresse": "Bingerville Derriere le Jardin Botanique. Cites Spiac, Opes 1, S 3 I, Gare de Taxi",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Akandje",
      "responsable": "M. Louis Amon",
      "tel": "0172750101",
      "tels": [
-      "0172750101",
-      "0506391655",
-      "0700779670"
+      "0172750101"
      ],
-     "adresse": "Bingerville Akandje 2 en Face du Marché Non Loin des Societes Promotions Performers",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Idureil",
      "responsable": "Mme Soma Kyna Auguste Epse Angama",
      "tel": "0555740618",
      "tels": [
-      "0555740618",
-      "0749379573"
+      "0555740618"
      ],
-     "adresse": "Bingerville Koffikro Carrefour Bassamoise Non Loin de Cote d'Ivoire Energie",
+     "adresse": null,
      "commune": "Bingerville",
-     "quartier": "Bingerville"
+     "quartier": null
     },
     {
      "nom": "Pharmacie Hosanna",
      "responsable": "M. Daipo Guy",
      "tel": "2722552559",
      "tels": [
-      "2722552559",
-      "0101172931",
-      "0797643350"
+      "2722552559"
      ],
-     "adresse": "Riviera 3 Triangle/ entre le Centre des Impots de la Riviera et le Rd Point de l'Ancien Camp d'Akouédo/près de la Clinique St Viateur.",
-     "commune": "Cocody",
-     "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+     "adresse": null,
+     "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+     "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
     },
     {
      "nom": "Pharmacie St Georges d'Akouédo",
@@ -3094,33 +2909,31 @@
      "tels": [
       "2722472238"
      ],
-     "adresse": "Riviera III Apres Barrage / Tout Droit Autoroute de Bingerville / Quartier Genie 2000 1er Carrefour",
-     "commune": "Cocody",
-     "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+     "adresse": null,
+     "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+     "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
     },
     {
      "nom": "Pharmacie les Hortensias",
      "responsable": "Mme Pillah-Niali Epse N'Zi Jacqueline",
      "tel": "2722267588",
      "tels": [
-      "2722267588",
-      "0749494933"
+      "2722267588"
      ],
-     "adresse": "Riviera Akouédo Extension Face A la Cité Atci, Ancienne Route de Bingerville",
-     "commune": "Cocody",
-     "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+     "adresse": null,
+     "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+     "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
     },
     {
      "nom": "Pharmacie Eau Vive",
      "responsable": "Mme Boni Andree Marie Carmen",
      "tel": "2722473445",
      "tels": [
-      "2722473445",
-      "0758035800"
+      "2722473445"
      ],
-     "adresse": "Route Abatta / Carrefour Supermarche Ab Center",
-     "commune": "Cocody",
-     "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+     "adresse": null,
+     "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+     "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
     },
     {
      "nom": "Pharmacie les Laureats",
@@ -3129,42 +2942,38 @@
      "tels": [
       "0584431515"
      ],
-     "adresse": "Riviera Abatta / au Rez de Chaussee de l'Immeuble Sorana, A 50m de l'École Jules Verne, près de la Station Shell",
-     "commune": "Cocody",
-     "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+     "adresse": null,
+     "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+     "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
     },
     {
      "nom": "Pharmacie la Bénédiction",
      "responsable": "M. Gbey Sigui Diomande",
      "tel": "2722304240",
      "tels": [
-      "2722304240",
-      "0161066100"
+      "2722304240"
      ],
-     "adresse": "Zone de la Cité Sir / en Venant du CHU Tourner A Gauche aux Feux Tricolores / en Venant du Carrefour Nouveau Goudron Aller Tout Droit aux Feux Tricolores.",
-     "commune": "Cocody",
-     "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+     "adresse": null,
+     "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+     "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
     },
     {
      "nom": "Pharmacie Ephrata",
      "responsable": "Mme Doumatey Sylvie Epse Soppi",
      "tel": "0575379407",
      "tels": [
-      "0575379407",
-      "0777369010"
+      "0575379407"
      ],
-     "adresse": "Prolongement Mission Ephrata Riviera Carrefour / Abatta A Gauche sur la Route de la Cité Sir",
-     "commune": "Cocody",
-     "quartier": "Zone Akouédo – Palmeraie Extension – Abatta"
+     "adresse": null,
+     "commune": "Zone Akouédo + Palmeraie Extension + Abatta",
+     "quartier": "Zone Akouédo + Palmeraie Extension + Abatta"
     },
     {
      "nom": "Pharmacie Arnica",
      "responsable": "M. Ouffoue Jules Olivier",
-     "tel": "0778591407",
-     "tels": [
-      "0778591407"
-     ],
-     "adresse": "22 59 56 78 / Riviera II près de la Petite Mosquee",
+     "tel": null,
+     "tels": [],
+     "adresse": "22 59 56 78",
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3173,10 +2982,9 @@
      "responsable": "Mme Kone Epse Coly Alimatou",
      "tel": "2722246159",
      "tels": [
-      "2722246159",
-      "0779050505"
+      "2722246159"
      ],
-     "adresse": "II Plateaux 7eme Tranche / Route d'Attoban / 50 M Commissariat 30eme Arrondissement",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3185,21 +2993,20 @@
      "responsable": "Mme Diakite Serie Marie Cecile",
      "tel": "2722477676",
      "tels": [
-      "2722477676",
-      "0707413858"
+      "2722477676"
      ],
-     "adresse": "Riviera III Allabra /Par le Bd Mitterrand/ Face A Cap Nord",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
     {
      "nom": "Pharmacie Philadelphie",
-     "responsable": "M. adon Jean Jacques",
+     "responsable": "M. Adon Jean Jacques",
      "tel": "0544623542",
      "tels": [
       "0544623542"
      ],
-     "adresse": "Cocody Riviera Golf Carrefour Sol Beni A l'Arret de Bus N°28 M'Pouto",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3208,11 +3015,9 @@
      "responsable": "M. Lamine Lachiroy",
      "tel": "0712184791",
      "tels": [
-      "0712184791",
-      "0171206721",
-      "0505000952"
+      "0712184791"
      ],
-     "adresse": "Riviera Palmeraie / Sci les Rosiers 1er Programme en Face de la Barriere 6",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3221,11 +3026,9 @@
      "responsable": "Mme Gabla Toutoukpe Liliane",
      "tel": "2722512575",
      "tels": [
-      "2722512575",
-      "0140340894",
-      "0712668574"
+      "2722512575"
      ],
-     "adresse": "Riviera Palmeraie /Situe entre le Supermarche Cdci et l'École Maci-Canada",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3234,11 +3037,9 @@
      "responsable": "M. Kouame Tikori Roger",
      "tel": "2722496136",
      "tels": [
-      "2722496136",
-      "0102439410",
-      "0758188177"
+      "2722496136"
      ],
-     "adresse": "Cocody 9eme Tranche Abri 2000 sur Voie Principale entre Rond Point Ado et Celui Avant la Phcie Hermes",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3249,7 +3050,7 @@
      "tels": [
       "0788880480"
      ],
-     "adresse": "Riviera Palmeraie / 200 M du Rond Point St Viateur Route Hôpital Général d'Angre",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3258,10 +3059,9 @@
      "responsable": "Mme Yeo Diaby Sabine",
      "tel": "2721760645",
      "tels": [
-      "2721760645",
-      "0707006666"
+      "2721760645"
      ],
-     "adresse": "Riviera Palmeraie Dans le Centre Commercial de Kokoh Mall A 400 M du Nouveau CHU d'Angre",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3270,12 +3070,9 @@
      "responsable": "M. Sanle Cresort",
      "tel": "2722899971",
      "tels": [
-      "2722899971",
-      "0710295515",
-      "0502325959",
-      "0151349696"
+      "2722899971"
      ],
-     "adresse": "Petro- Ivoire Djorogobite 1 / Adossee A Chateaux et Lumieres/ Avenue Tiemoko Meyliet Avant le Terminus SOTRA",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3284,10 +3081,9 @@
      "responsable": "Mme Abiyou-Hua Nadege Andree",
      "tel": "0707936850",
      "tels": [
-      "0707936850",
-      "2722494934"
+      "0707936850"
      ],
-     "adresse": "Cocody Riviera Bonoumin / Voie Menant du College Andre Malrhaux A l'Église la Destinee (Nouveau Goudron)",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "Riviera"
     },
@@ -3296,24 +3092,22 @@
      "responsable": "Mme Bakayoko Ahoua",
      "tel": "2722442090",
      "tels": [
-      "2722442090",
-      "0778125747"
+      "2722442090"
      ],
-     "adresse": "Complexe Ho Ier Ivoire Palm Club / Boutique N° 7",
+     "adresse": null,
      "commune": "Cocody",
-     "quartier": "Cocody"
+     "quartier": "Cocody Centre"
     },
     {
      "nom": "Pharmacie Victoire Marie de Blockhauss",
      "responsable": "Mme Inchaud Anongba Edwige",
      "tel": "2722486891",
      "tels": [
-      "2722486891",
-      "0757492287"
+      "2722486891"
      ],
-     "adresse": "Terminus SOTRA / 200 M de l'Ho Ivoire",
+     "adresse": null,
      "commune": "Cocody",
-     "quartier": "Cocody"
+     "quartier": "Cocody Centre"
     },
     {
      "nom": "Pharmacie Ste Trinité",
@@ -3322,7 +3116,7 @@
      "tels": [
       "2722416888"
      ],
-     "adresse": "Carrefour Bd Latrille / Route de Williamsville / près Super Marché Prix Choc / Ligne Bus 49",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3333,7 +3127,7 @@
      "tels": [
       "2722413390"
      ],
-     "adresse": "20 67 II Plateaux Rue des Jardins / Carrefour Commissariat 12eme Arrondt.",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3342,11 +3136,9 @@
      "responsable": "Mme Diaha Christiane",
      "tel": "2722270117",
      "tels": [
-      "2722270117",
-      "0710394194",
-      "0500175757"
+      "2722270117"
      ],
-     "adresse": "Cocody 2 Plateaux Vallon, Derriere Station Total Rue des Jardins, A Cote de l'Ho la Licorne",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3355,11 +3147,9 @@
      "responsable": "Mme Tia Lou Boti Marie-Chantal",
      "tel": "0506359305",
      "tels": [
-      "0506359305",
-      "0757492291",
-      "0747720304"
+      "0506359305"
      ],
-     "adresse": "II Plateaux Aghien / Commandant Sanon près de la Boulangerie Top Pain",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3368,10 +3158,9 @@
      "responsable": "Mme Emieme Epse Yayo Arlette",
      "tel": "0707203477",
      "tels": [
-      "0707203477",
-      "2722534778"
+      "0707203477"
      ],
-     "adresse": "Mahou A la Rue des Bars",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3380,10 +3169,9 @@
      "responsable": "Mme Ahnoux Ehkong M. C.",
      "tel": "2722421458",
      "tels": [
-      "2722421458",
-      "0777374428"
+      "2722421458"
      ],
-     "adresse": "Angre Bd Latrille/ 200 M Apres Petro-Ivoire /Carrefour Cafeiers 2 Stars 6 / Non Loin des Etablissements Cousteau",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3392,11 +3180,9 @@
      "responsable": "M. M'Bassidje Kouao",
      "tel": "2722287057",
      "tels": [
-      "2722287057",
-      "0769458133",
-      "2722501032"
+      "2722287057"
      ],
-     "adresse": "II Plateaux Angre 9eme Tranche près de la CNPS Entrée Cité Star 12",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3405,10 +3191,9 @@
      "responsable": "Mme Mambo Tchemele Linda",
      "tel": "2722523490",
      "tels": [
-      "2722523490",
-      "0748209078"
+      "2722523490"
      ],
-     "adresse": "Cafeiers 6 / Apres la Djibi / Route 9eme Tranche / Face Cité Bceao",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3419,7 +3204,7 @@
      "tels": [
       "2722522376"
      ],
-     "adresse": "3eme Rue A Gauche / Apres Terminus Bus 81/82 / Dans le Centre Commercial de la Djibi",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3428,10 +3213,9 @@
      "responsable": "M. Kouassi Michel Agbehy",
      "tel": "0711111155",
      "tels": [
-      "0711111155",
-      "2722271575"
+      "0711111155"
      ],
-     "adresse": "II Plateaux Angre Chateau/ Carrefour des Pretres",
+     "adresse": null,
      "commune": "Cocody",
      "quartier": "II Plateaux"
     },
@@ -3440,10 +3224,9 @@
      "responsable": "Mme Coulibaly S. Assetou",
      "tel": "2721286236",
      "tels": [
-      "2721286236",
-      "0101012332"
+      "2721286236"
      ],
-     "adresse": "Koumassi Remblais Rue du Canal Face Station Petroci",
+     "adresse": null,
      "commune": "Koumassi",
      "quartier": null
     },
@@ -3452,10 +3235,9 @@
      "responsable": "M. Dagou Adon Christophe",
      "tel": "2721363447",
      "tels": [
-      "2721363447",
-      "0747156661"
+      "2721363447"
      ],
-     "adresse": "Koumassi Remblais Ligne 11 / entre les Carrefours Colombe et 3 Ampoules",
+     "adresse": null,
      "commune": "Koumassi",
      "quartier": null
     },
@@ -3464,10 +3246,9 @@
      "responsable": "Mme Diaby Traore Djeneba",
      "tel": "2721285624",
      "tels": [
-      "2721285624",
-      "0707591497"
+      "2721285624"
      ],
-     "adresse": "Koumassi Boulevard du 7 Decembre en Face du Foyer des Jeunes - près de l'Église St Etienne",
+     "adresse": null,
      "commune": "Koumassi",
      "quartier": null
     },
@@ -3476,10 +3257,9 @@
      "responsable": "Mme Mambey Papaly Adjoa Sika",
      "tel": "2721361891",
      "tels": [
-      "2721361891",
-      "0102737507"
+      "2721361891"
      ],
-     "adresse": "Koumassi Nord-Est/ Face Residences Agoutis/Carrefour Campement",
+     "adresse": null,
      "commune": "Koumassi",
      "quartier": null
     },
@@ -3488,10 +3268,9 @@
      "responsable": "Mme Ibo Odi Catherine",
      "tel": "2721527757",
      "tels": [
-      "2721527757",
-      "0759064011"
+      "2721527757"
      ],
-     "adresse": "Koumassi SICOGI III / Face Depot SOTRA / Dernier Arret Bus 25",
+     "adresse": null,
      "commune": "Koumassi",
      "quartier": null
     },
@@ -3500,10 +3279,9 @@
      "responsable": "M. Akonguhi N'Dry Jules",
      "tel": "2722461970",
      "tels": [
-      "2722461970",
-      "0705773907"
+      "2722461970"
      ],
-     "adresse": "Koumassi Quartier Inch'Allah/ Rue des Sciences, au Rdc de l'Immeuble ''la Lune''",
+     "adresse": null,
      "commune": "Koumassi",
      "quartier": null
     },
@@ -3512,10 +3290,9 @@
      "responsable": "Mme Nuan-Aliman Elisabeth",
      "tel": "2721398381",
      "tels": [
-      "2721398381",
-      "0777308032"
+      "2721398381"
      ],
-     "adresse": "Marcory Nouveau Marché / Bd du Cameroun / Bus N° 05",
+     "adresse": null,
      "commune": "Marcory",
      "quartier": "Marcory Nord"
     },
@@ -3526,7 +3303,7 @@
      "tels": [
       "2721567715"
      ],
-     "adresse": "Avenue de la Cote d'Ivoire / Non Loin de la Pmi de Marcory",
+     "adresse": null,
      "commune": "Marcory",
      "quartier": "Marcory Nord"
     },
@@ -3535,10 +3312,9 @@
      "responsable": "M. Taqui Jean Olivier",
      "tel": "2721263019",
      "tels": [
-      "2721263019",
-      "0708018338"
+      "2721263019"
      ],
-     "adresse": "Bd de Loraine / Face A la Sib Marcory et Station Texaco",
+     "adresse": null,
      "commune": "Marcory",
      "quartier": "Marcory Nord"
     },
@@ -3549,7 +3325,7 @@
      "tels": [
       "2721262797"
      ],
-     "adresse": "Marcory Anoumaba vers Artci / au Niveau de l'Institut Froebel",
+     "adresse": null,
      "commune": "Marcory",
      "quartier": "Anoumabo"
     },
@@ -3558,10 +3334,9 @@
      "responsable": "Mme Aka Lyne Wayou",
      "tel": "0140306980",
      "tels": [
-      "0140306980",
-      "0747764495"
+      "0140306980"
      ],
-     "adresse": "Marcory Zone 4c / Rue du Canal / Face Immeuble les Elfes",
+     "adresse": null,
      "commune": "Marcory",
      "quartier": "Marcory Sud"
     },
@@ -3570,10 +3345,9 @@
      "responsable": "M. Blohoua Erick Olivier",
      "tel": "2721259676",
      "tels": [
-      "2721259676",
-      "0101036605"
+      "2721259676"
      ],
-     "adresse": "Zone 4 C / 36 Rue Paul Langevin / A 500 M de Mercedes",
+     "adresse": null,
      "commune": "Marcory",
      "quartier": "Marcory Sud"
     },
@@ -3582,10 +3356,9 @@
      "responsable": "Mme Kesse Rita Yah Murielle / M. Bedji Blaise Antoine",
      "tel": "2721353515",
      "tels": [
-      "2721353515",
-      "0502492107"
+      "2721353515"
      ],
-     "adresse": "Centre Commercial Prima",
+     "adresse": null,
      "commune": "Marcory",
      "quartier": "Marcory Sud"
     },
@@ -3594,11 +3367,9 @@
      "responsable": "M. Pitte Beugre",
      "tel": "2720227598",
      "tels": [
-      "2720227598",
-      "0505276877",
-      "0505279649"
+      "2720227598"
      ],
-     "adresse": "43 62 / 23 73 / Av. Marchand entre Externat St. Paul et Ho Ibis Plateau",
+     "adresse": null,
      "commune": "Plateau",
      "quartier": null
     },
@@ -3609,21 +3380,20 @@
      "tels": [
       "2721277848"
      ],
-     "adresse": "79 43 / Angle Av. Pacifique & Rue des Espadons Prolongement de la Boulangerie Boe et du Ceg / Port Bouët",
+     "adresse": null,
      "commune": "Port-Bouët",
-     "quartier": "Centre"
+     "quartier": "Port Bouët Centre"
     },
     {
      "nom": "Pharmacie St Ambroise",
      "responsable": "M. Yayo Serge",
      "tel": "2521006275",
      "tels": [
-      "2521006275",
-      "0566019999"
+      "2521006275"
      ],
-     "adresse": "Port Bouët SOGEFIHA Face au Stade Seni Fofana",
+     "adresse": null,
      "commune": "Port-Bouët",
-     "quartier": "Centre"
+     "quartier": "Port Bouët Centre"
     },
     {
      "nom": "Pharmacie Djigui",
@@ -3632,9 +3402,9 @@
      "tels": [
       "2121800534"
      ],
-     "adresse": "Face Nouveau Marché 30 M du Commissariat / Angle Avenue Atlantique et Av. Pacifique",
+     "adresse": null,
      "commune": "Port-Bouët",
-     "quartier": "Centre"
+     "quartier": "Port Bouët Centre"
     },
     {
      "nom": "Pharmacie des Entreprises",
@@ -3643,7 +3413,7 @@
      "tels": [
       "2721271732"
      ],
-     "adresse": "Vridi Zone Industrielle Face Ancien Toyota-Premoto sur Voie Principale 250 M Environ du Tripostal",
+     "adresse": null,
      "commune": "Port-Bouët",
      "quartier": "Vridi"
     },
@@ -3652,47 +3422,42 @@
      "responsable": "M. Bruno Basile",
      "tel": "0101693891",
      "tels": [
-      "0101693891",
-      "0708024786"
+      "0101693891"
      ],
-     "adresse": "Port Bouët / Rue Casier Carrefour Bachirou sur la Voie de l'Église Catholique Christ Roi de Jean Folly",
+     "adresse": null,
      "commune": "Port-Bouët",
-     "quartier": "Adjouffou / Gonzaq / Anani"
+     "quartier": "Adjouffou + Gonzaq + Anani"
     },
     {
      "nom": "Pharmacie St Louis de Gonzag",
      "responsable": "Mme Eboua M. Thérèse Epse Kodja",
      "tel": "0758094625",
      "tels": [
-      "0758094625",
-      "0142509855"
+      "0758094625"
      ],
-     "adresse": "Face Lycee Municipal de Gonzag",
+     "adresse": null,
      "commune": "Port-Bouët",
-     "quartier": "Adjouffou / Gonzaq / Anani"
+     "quartier": "Adjouffou + Gonzaq + Anani"
     },
     {
      "nom": "Pharmacie de la Bénédiction",
      "responsable": "M. Vehi Jean-Baptiste Innocent",
      "tel": "0143208214",
      "tels": [
-      "0143208214",
-      "2733734846",
-      "2833734835"
+      "0143208214"
      ],
-     "adresse": "Carrefour Motar Dans la Zone du Jockey Club - Gonzagueville Cocoteraie",
+     "adresse": null,
      "commune": "Port-Bouët",
-     "quartier": "Adjouffou / Gonzaq / Anani"
+     "quartier": "Adjouffou + Gonzaq + Anani"
     },
     {
      "nom": "Pharmacie Avenue 8",
      "responsable": "Mme Anoh Gnomalan Rose-Armande",
      "tel": "2721240591",
      "tels": [
-      "2721240591",
-      "0749031387"
+      "2721240591"
      ],
-     "adresse": "Près du Commissariat du 2eme Arrondt. et Cinema Vox",
+     "adresse": null,
      "commune": "Treichville",
      "quartier": null
     },
@@ -3701,10 +3466,9 @@
      "responsable": "Mme Doumbia Cissoko Mariame",
      "tel": "2721251314",
      "tels": [
-      "2721251314",
-      "2721251315"
+      "2721251314"
      ],
-     "adresse": "Treichville Bd Marseille entre Sari – Peugeot et Ets Bernabe / Face Ci Ecom",
+     "adresse": null,
      "commune": "Treichville",
      "quartier": null
     },
@@ -3713,10 +3477,9 @@
      "responsable": "M. Anoma Joel",
      "tel": "2721254583",
      "tels": [
-      "2721254583",
-      "0140599039"
+      "2721254583"
      ],
-     "adresse": "Entrée Quartier Douanes Par Bd Valery Giscard d'Estaing /Face Marché de Portables",
+     "adresse": null,
      "commune": "Treichville",
      "quartier": null
     },
@@ -3725,35 +3488,20 @@
      "responsable": "M. Akre Beugre Theodore",
      "tel": "2721323990",
      "tels": [
-      "2721323990",
-      "0171288572",
-      "0758480789"
+      "2721323990"
      ],
-     "adresse": "Face Nouveau Lycee Municipal d'Attécoubé / près de la Formation Sanitaire M. Faitai Abobodoume / Carrefour des Gbakas",
+     "adresse": null,
      "commune": "Yopougon",
-     "quartier": "Abobodoume / Locodjoro"
-    },
-    {
-     "nom": "Pharmacie Mère de Graces",
-     "responsable": "M. Kei Kian Toualy Eric",
-     "tel": "0556004354",
-     "tels": [
-      "0556004354",
-      "0720603560"
-     ],
-     "adresse": "27 / 23 22 85 02 / Banco Nord sur l'Axe Institut des Aveugles - S.i Beton",
-     "commune": "Yopougon",
-     "quartier": "Abobodoume / Locodjoro"
+     "quartier": "Abobodoume + Locodjoro"
     },
     {
      "nom": "Pharmacie Vie Divine d'Allokoi",
      "responsable": "Mme Akatchi Bomisso Sylvie",
      "tel": "0705757690",
      "tels": [
-      "0705757690",
-      "0501192323"
+      "0705757690"
      ],
-     "adresse": "Autoroute du Nord (Km22) en Face de la Nouvelle Zone Industrielle de Yopougon",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Allokoi PK 23"
     },
@@ -3762,11 +3510,9 @@
      "responsable": "M. Sotty Koffi Gervais",
      "tel": "0142719028",
      "tels": [
-      "0142719028",
-      "0777307804",
-      "2723241946"
+      "0142719028"
      ],
-     "adresse": "Yopougon SICOGI Face College William Ponty",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 1"
     },
@@ -3775,10 +3521,9 @@
      "responsable": "M. Domo Aboude Jean-Claude",
      "tel": "2523012000",
      "tels": [
-      "2523012000",
-      "0708768464"
+      "2523012000"
      ],
-     "adresse": "Yopougon SOGEFIHA \" Magasin \" / Route Niangon",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 2"
     },
@@ -3787,10 +3532,9 @@
      "responsable": "Mme Ikpe Soro Marcelle Olga.",
      "tel": "0103133552",
      "tels": [
-      "0103133552",
-      "0172605692"
+      "0103133552"
      ],
-     "adresse": "Yopougon Attie Nouveau Goudron A Proximite de l'Espace Allocodrome de Banco II /Face EPP Banco Iix",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 3"
     },
@@ -3799,10 +3543,9 @@
      "responsable": "M. Coulibaly Eric Richard",
      "tel": "0789844982",
      "tels": [
-      "0789844982",
-      "0141000243"
+      "0789844982"
      ],
-     "adresse": "Yopougon Toit Rouge Apres la Poste/ sur Voie Allant A la Lonaci et au College Offoumou Yapo",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 4"
     },
@@ -3811,11 +3554,9 @@
      "responsable": "M. Kouakou Kouadio Evariste",
      "tel": "0102217727",
      "tels": [
-      "0102217727",
-      "0758499692",
-      "2523001467"
+      "0102217727"
      ],
-     "adresse": "Yopougon Sopim / Ancien Bel Air Avant Carrefour College St Louis Zone du Marché Gfci Face Maquis le \" Pitch \"",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 5"
     },
@@ -3826,7 +3567,7 @@
      "tels": [
       "2723458407"
      ],
-     "adresse": "Toit Rouge / Route Abobodoume",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 6"
     },
@@ -3835,10 +3576,9 @@
      "responsable": "M. Kouassi Atse Cedric.",
      "tel": "0758094725",
      "tels": [
-      "0758094725",
-      "2723504879"
+      "0758094725"
      ],
-     "adresse": "Yopougon Camp Militaire / Gare Gbakas / 200 M Terminus SOTRA / Bus 37",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 7"
     },
@@ -3847,11 +3587,9 @@
      "responsable": "M. Kouassi N'Dri N. Honore",
      "tel": "2723426884",
      "tels": [
-      "2723426884",
-      "0704539758",
-      "0505061960"
+      "2723426884"
      ],
-     "adresse": "A 300 M du Supermarche ''Super U'' Ancien Cinema Saguidiba en Allant vers la SIDECI",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 8"
     },
@@ -3860,10 +3598,9 @@
      "responsable": "M. Boti Marc Arsene",
      "tel": "0720107090",
      "tels": [
-      "0720107090",
-      "2523002052"
+      "0720107090"
      ],
-     "adresse": "Yopougon Maroc Carrefour Obama entre Station Shell et Ho Kimi",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 9"
     },
@@ -3872,11 +3609,9 @@
      "responsable": "M. Zoraud Alain",
      "tel": "2723456238",
      "tels": [
-      "2723456238",
-      "0101180225",
-      "0789401420"
+      "2723456238"
      ],
-     "adresse": "Yopougon Niangon Nord Academie Fin Goudron (Route de Pays Bas)",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 10"
     },
@@ -3885,10 +3620,9 @@
      "responsable": "Mme Traore Aissata",
      "tel": "2723462715",
      "tels": [
-      "2723462715",
-      "0504986025"
+      "2723462715"
      ],
-     "adresse": "27 80 / Yopougon Niangon Nord / entre Station Lubafrique & College Anador",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 11"
     },
@@ -3897,10 +3631,9 @@
      "responsable": "M. Angnimel Lasme Herve",
      "tel": "2723466053",
      "tels": [
-      "2723466053",
-      "0103218860"
+      "2723466053"
      ],
-     "adresse": "Route Niangon Nord - Face Mosquee Al Bilal / Bus N° 39",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 12"
     },
@@ -3911,7 +3644,7 @@
      "tels": [
       "2723451152"
      ],
-     "adresse": "Yopougon Ananeraie Route de Dabou entre Manutention Africaine et Carrefour Sodeci Face Quartier Bonikro",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 13"
     },
@@ -3920,10 +3653,9 @@
      "responsable": "Mme Sonhon Anet",
      "tel": "2723415312",
      "tels": [
-      "2723415312",
-      "0703949878"
+      "2723415312"
      ],
-     "adresse": "Yopougon Face au CHU",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 14"
     },
@@ -3934,7 +3666,7 @@
      "tels": [
       "2723525866"
      ],
-     "adresse": "Yopougon Gesco Autoroute du Nord 100 Metres Avant le Corridor",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 15"
     },
@@ -3943,10 +3675,9 @@
      "responsable": "M. Aguidou Nguessan Herve",
      "tel": "0787437727",
      "tels": [
-      "0787437727",
-      "0140057648"
+      "0787437727"
      ],
-     "adresse": "Yopougon Quartier Beago / près de l'Église Catholique Ste Trinité",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 16"
     },
@@ -3955,10 +3686,9 @@
      "responsable": "M. Kouakou Ivan Bekan-N'Thy",
      "tel": "0719464607",
      "tels": [
-      "0719464607",
-      "0594946262"
+      "0719464607"
      ],
-     "adresse": "Yopougon Zone Industrielle / Quartier Déguerpi",
+     "adresse": null,
      "commune": "Yopougon",
      "quartier": "Secteur 17"
     },
