@@ -1,9 +1,9 @@
 # Dernière récupération des pharmacies de garde
 
-2026-12-19 10:57 UTC
+2026-12-26 11:52 UTC
 
 - **UNPPCI articles** : aucun « Tour de garde » du mois parmi les articles 293 à 304
 - **PDF garde-octobre-2026.pdf** : Abidjan : 5 semaines, 581 entrées (2026-10-03→2026-10-09: 116, 2026-10-10→2026-10-16: 114, 2026-10-17→2026-10-23: 115, 2026-10-24→2026-10-30: 119, 2026-10-31→2026-11-06: 117)
-- **pharmacies-de-garde.ci** : 120 pharmacies, période 2026-12-19→2026-12-25
-- **annuaireci.com** : 0 pharmacies, période 2026-12-19→2026-12-25
-- **Pharmacies de garde** : 1 semaine(s) : 2026-12-19→2026-12-25 (120, pharmacies-de-garde.ci (Abidjan))
+- **pharmacies-de-garde.ci** : 116 pharmacies, période non trouvée
+- **annuaireci.com** : 0 pharmacies, période non trouvée
+- ⚠️ **Pharmacies de garde** : aucune liste récupérée : fichier inchangé
